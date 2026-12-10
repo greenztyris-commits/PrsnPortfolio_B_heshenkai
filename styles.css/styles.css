@@ -15,7 +15,7 @@
     top: 0 ;
     left:0 ;
     width:100%;
-    padding: 1rem;
+    padding: 20px, 10%;
     background:transparent ;
     display: flex;
     justify-content: space-between;
@@ -25,11 +25,13 @@
 }
 .logo{
     position: relative;
-    font-size: 25px;
+    font-size: 36px;
     color : white;
     text-decoration: none;
     font-weight: 600;
 }
+
+
 /*nav bar sec for link or giggle */
 .navbar_a{
     display :inline-block;
