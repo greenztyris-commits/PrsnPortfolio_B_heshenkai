@@ -11,22 +11,24 @@ body {
 }
 
 .header {
-    position: fixed;
+    position: relative;
     top: 0;
     left: 0;
     width: 100%;
-    padding: 20px 10%;
-    background: url('./custom_asset/Logo.jpg') no-repeat ;
+   padding:10px;
+    background: url('./custom_asset/Logo.jpg') no-repeat;
+    background-size: 120%;
     display: flex;
     justify-content: space-between;
     align-items: center;
     z-index: 100;
 }
-
+  
+/*logo*/
 .logo {
     position: relative;
-
-    font-size: 36px;
+    
+    font-size: 2.0vw;
     color: black;
     text-decoration: none;
     font-weight: 600;
@@ -39,25 +41,26 @@ body {
     color: black;
     text-decoration: none;
     font-weight: 500;
-    margin-left: 35px;
+    margin-left: 40px;
     transition: 0.25s;
 }
 
 .navbar a:hover {
     color: #82701a;
 }
-
+/*main design for the front page web*/
 .main_hall {
     position: relative;
     width: 100%;
     height: 100vh;
     background: url('./custom_asset/background_01.jpg') no-repeat;
-    background-size: 100%;
+    background-size: 120%;
     background-position: left;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 1rem;
+    padding: 20px;
+    z-index: 110;
 }
 
 .main_hall-content {
@@ -65,17 +68,17 @@ body {
 }
 
 .main_hall-content h3 {
-    font-size: 32px;
+    font-size: 1.0vw;
     font-weight: 600;
 }
 
 .main_hall-content h2 {
-    font-size: 21px;
+    font-size: 1.0vw;
     font-weight: 300;
 }
 
 .main_hall-content h1 {
-    font-size: 28px;
+    font-size: 2.0vw;
     font-weight: 700;
     margin: -3px 0;
 }
