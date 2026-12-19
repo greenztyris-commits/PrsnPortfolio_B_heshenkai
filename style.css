@@ -16,15 +16,18 @@ body {
     top: 0;
     left: 0;
     width: 100%;
-    padding: 10px;
+    padding: 60px;
     background: url('./custom_asset/Logo.png') no-repeat;
+   
     background-size: 100%;
+    background-color: #f7ecd8;
     display: flex;
     justify-content: space-between;
     align-items: center;
     z-index: 100;
 }
-  
+ 
+
 /*logo*/
 .logo {
     position: relative;
@@ -35,36 +38,46 @@ body {
     font-weight: 600;
 }
 
+.fa {
+    padding: 20px;
+    font-size: 70px;
+    width: 50px;
+    text-align: center;
+    color:#ffa34b;
+    text-decoration: none;
+    border-radius: 50%;
+}
 /* nav bar sec for link or giggle */
 .navbar a {
-    display: inline-block;
-    font-size:2.0vw;
-    
-    text-decoration: underline;
-    font-weight: 500;
-    margin-left: 40px;
-    transition: 0.25s;
-    position: relative;
- 
+    display: list-item;
+    font-size:1.0vw;
+    color:#171210;
+    font-weight: 400;
+    margin-left: 35px;
+    transition: .5s;
+    position:  relative;
+    text-align:left;
+    padding:10px;
+    text-decoration: none;
 }
 
 
 .navbar a:hover {
-    color: #82701a;
+    color: #ff7373;
 }
 /*main design for the front page web*/
 .main_hall {
     position: relative;
     width: 100%;
-    height: 100vh;
+    height: 100vb;
     background: url('./custom_asset/background_01.jpg') no-repeat;
     background-size: 120%;
     background-position: center;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 20px;
-    z-index: 110;
+    padding:20px;
+    z-index: 100;
 }
 
 .main_hall-content {
@@ -86,24 +99,26 @@ body {
     font-weight: 700;
     margin: -3px 0;
 }
+/*profile picture*/
 .local {
     position: relative;
-    z-index: -1;
+
     width: 100%;
-    height: 10.0vh;
+    height: 100vb;
     background: url(./custom_asset/a_fake_profile.png) no-repeat;
-    background-position-y: 80px;
-    background-position-x: 80px;
+    background-position-y: 110px;
+    background-position-x: 125px;
     display: flex;
     padding: 0px;
     justify-content: center;
     align-items: center;
-    width: 740px;
-    height: 740px;
+    width: 100%;
+    height: 100vh;
     object-fit: cover;
     border-radius: 50%;
     -webkit-mask-image: radial-gradient( circle, black 100%, transparent 100%, transparent 0%, black 67% );
     mask-image: radial-gradient( circle, black 50%, transparent 0%, transparent 100%, black 67% );
+    transition: .2s;
 }
 
 .local-content {
@@ -120,15 +135,40 @@ body {
     position: relative;
    
     width: 100px;
-    height: 100vh;
+    height: 100vb;
     color: black;
     background: url(./custom_asset/Decor_Set_ego1.png) no-repeat;
     
-    display: flex;
-    padding: 10px;
     background-position-y: 180px;
     background-position-x: 120px;
+    text-decoration:none;
+    display: flex;
+    padding: 10px;
     justify-content: space-between;
     align-content: center;
-    z-index: 90;
+    z-index: 100;
+
 }
+._decor content{
+    max-width: 100%;
+    max-height:100vb;
+
+
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 0 4px;
+}
+
+/* Create two equal columns that sits next to each other */
+.column {
+    flex: 50%;
+    padding: 0 4px;
+}
+
+    .column img {
+        margin-top: 8px;
+        vertical-align: middle;
+    }
