@@ -84,20 +84,25 @@ body {
     max-width: 500px;
 }
 
-.main_hall-content h3 {
-    font-size: 1.0vw;
-    font-weight: 600;
-}
+    .main_hall-content h3 {
+        font-size: 1.2vw;
+        font-weight: 600;
+        color: #ff7373;
+        text-decoration: underline;
+    }
 
 .main_hall-content h2 {
     font-size: 1.0vw;
     font-weight: 300;
+    color:#f7ecd8 ;
+  
 }
 
 .main_hall-content h1 {
     font-size: 2.0vw;
     font-weight: 700;
     margin: -3px 0;
+    color:#ffa34b;
 }
 /*profile picture*/
 .local {
@@ -106,14 +111,14 @@ body {
     width: 100%;
     height: 100vb;
     background: url(./custom_asset/a_fake_profile.png) no-repeat;
-    background-position-y: 110px;
-    background-position-x: 125px;
+    background-position-y: 120px;
+    background-position-x: 130px;
     display: flex;
     padding: 0px;
     justify-content: center;
     align-items: center;
     width: 100%;
-    height: 100vh;
+    height: 94vh;
     object-fit: cover;
     border-radius: 50%;
     -webkit-mask-image: radial-gradient( circle, black 100%, transparent 100%, transparent 0%, black 67% );
