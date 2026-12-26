@@ -4,6 +4,7 @@
     padding: 0;
     box-sizing: border-box;
     font-family: 'Times New Roman', serif;
+    background:transparent;
 }
 
 body {
@@ -16,22 +17,23 @@ body {
     top: 0;
     left: 0;
     width: 100%;
-    padding: 60px;
+    padding: 50px;
     background: url('./custom_asset/Logo.png') no-repeat;
-   
+    border:4px solid #fabf87;
     background-size: 100%;
     background-color: #f7ecd8;
     display: flex;
     justify-content: space-between;
     align-items: center;
     z-index: 100;
+    
 }
  
 
 /*logo*/
 .logo {
     position: relative;
-    
+    animation: slideRight 0.5s ease-in;
     font-size: 2.0vw;
     color: #82701a;
     text-decoration: none;
@@ -50,15 +52,18 @@ body {
 /* nav bar sec for link or giggle */
 .navbar a {
     display: list-item;
-    font-size:1.0vw;
-    color:#171210;
+    font-size: 1.0vw;
+    color: #171210;
     font-weight: 400;
+    letter-spacing:2px;
     margin-left: 35px;
     transition: .5s;
-    position:  relative;
-    text-align:left;
-    padding:10px;
+    position: relative;
+    text-align: left;
+    padding: 10px;
     text-decoration: none;
+    opacity:1;
+    animation:slideRight 1s ease-in;
 }
 
 
@@ -73,6 +78,8 @@ body {
     background: url('./custom_asset/background_01.jpg') no-repeat;
     background-size: 120%;
     background-position: center;
+    border:2px solid #d93500;
+    animation:slideTop .5s ease-in;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -88,7 +95,8 @@ body {
         font-size: 1.2vw;
         font-weight: 600;
         color: #ff7373;
-        text-decoration: underline;
+        text-decoration: none;
+        letter-spacing:1px;
     }
 
 .main_hall-content h2 {
@@ -104,21 +112,69 @@ body {
     margin: -3px 0;
     color:#ffa34b;
 }
+    .main_hall-content p {
+        font-size: 20px;
+    }
+/*the lower sci and button*/
+.main_hall-sci a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 30px;
+    height: 30px;
+    background: transparent;
+    border: 2px solid #ffa34b;
+    border-radius: 50%;
+    font-size: 1.0vw;
+    color: #ff713b;
+    text-decoration: none;
+    margin: 30px,15px,25px;
+    
+}
+
+.main_hall-sci a:hover{
+    background: #f7ecd8;
+    color: #171210;
+    box-shadow: 0 0 20px #f7ecd8;
+}
+.btn-box{
+    position: relative;
+    display:inline-block;
+    padding:7px 15px;
+    background:transparent;
+    border:2px solid #f7ecd8;
+    font-size:12px;
+    color:#f7ecd8;
+    margin:30px 10px;
+  
+    letter-spacing:2px;
+    text-decoration:none;
+    font-weight:600;
+
+}
+.btn-box:hover{
+    background:#f7ecd8;
+    color:#171210;
+    box-shadow: 0 0 5px #f7ecd8,
+        0 0 25px #f7ecd8,0 0 50px #f7ecd8,
+        0 0 80px #ff713b,0 0 150px #ff2525
+
+}
 /*profile picture*/
 .local {
     position: relative;
-
+    animation:slideleft 1s ease-in;
     width: 100%;
     height: 100vb;
     background: url(./custom_asset/a_fake_profile.png) no-repeat;
-    background-position-y: 120px;
-    background-position-x: 130px;
+    background-size:69%;
+    background-position:center;
     display: flex;
     padding: 0px;
     justify-content: center;
     align-items: center;
     width: 100%;
-    height: 94vh;
+    height: 90vh;
     object-fit: cover;
     border-radius: 50%;
     -webkit-mask-image: radial-gradient( circle, black 100%, transparent 100%, transparent 0%, black 67% );
@@ -136,44 +192,117 @@ body {
     font-display:inherit;
   
 }
+/*decoration for a good look to the portfolio*/
 ._decor {
-    position: relative;
-   
-    width: 100px;
+    position:center;
+    width: 100%;
     height: 100vb;
-    color: black;
-    background: url(./custom_asset/Decor_Set_ego1.png) no-repeat;
-    
-    background-position-y: 180px;
-    background-position-x: 120px;
+    background:#171210;
     text-decoration:none;
-    display: flex;
-    padding: 10px;
+    display: inline-block;
     justify-content: space-between;
     align-content: center;
     z-index: 100;
 
 }
-._decor content{
+._decor-content{
     max-width: 100%;
     max-height:100vb;
 
 
 }
 
-.row {
-    display: flex;
-    flex-wrap: wrap;
-    padding: 0 4px;
+._decor-content h1{
+    font-size:1vw;
+    font-weight:200;
+    font-display:inherit;
+}
+._decor-content h2 {
+        font-size: 1vw;
+        font-weight: 400;
+        font-display: inherit;
+ }
+
+/*import from w3school*/
+div.gallery {
+    border: 3px solid #fabf87;
+    
 }
 
-/* Create two equal columns that sits next to each other */
-.column {
-    flex: 50%;
-    padding: 0 4px;
-}
-
-    .column img {
-        margin-top: 8px;
-        vertical-align: middle;
+    div.gallery:hover {
+        border: 2px solid #f7ecd8;
+       
     }
+
+    div.gallery img {
+        width: 100%;
+        height: auto;
+       
+    }
+
+div.desc {
+    padding: 15px;
+    text-align: center;
+    color:#ffa34b;
+    
+}
+
+
+
+.responsive {
+    padding: 0 6px;
+    float: left;
+    width: 24.99999%;
+}
+
+@media only screen and (max-width: 700px) {
+    .responsive {
+        width: 49.99999%;
+        margin: 6px 0;
+    }
+}
+
+@media only screen and (max-width: 500px) {
+    .responsive {
+        width: 100%;
+    }
+}
+
+.clearfix:after {
+    content: "";
+    display: table;
+    clear: both;
+}
+/*animation*/
+@keyframes slideRight{
+    0%{
+        transform: translateX(-100px);
+        opacity:0;
+    }
+    100%{
+        transform: translateX(0px);
+        opacity:1;
+    }
+}
+@keyframes slideTop {
+    0% {
+        transform: translateY(-100px);
+        opacity:0;
+    }
+
+    100% {
+        transform: translateY(0px);
+        opacity: 1;
+    }
+}
+@keyframes slideleft {
+    0% {
+        transform: translateX(100px);
+        opacity: 0;
+    }
+
+    100% {
+        transform: translateX(0px);
+        opacity: 1;
+    }
+}
