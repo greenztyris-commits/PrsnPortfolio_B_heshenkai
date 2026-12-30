@@ -208,8 +208,15 @@ body {
 ._decor-content{
     max-width: 100%;
     max-height:100vb;
+    
 
-
+}
+div._decor-content img{
+    position:relative;
+    place-items:right;
+    display:flex;
+    width:300px;
+    height:auto;
 }
 
 ._decor-content h1{
@@ -226,17 +233,18 @@ body {
 /*import from w3school*/
 div.gallery {
     border: 3px solid #fabf87;
-    
+    background: #171210;
 }
 
     div.gallery:hover {
         border: 2px solid #f7ecd8;
        
     }
-
+   
     div.gallery img {
         width: 100%;
         height: auto;
+        
        
     }
 
@@ -253,6 +261,7 @@ div.desc {
     padding: 0 6px;
     float: left;
     width: 24.99999%;
+    background: #171210;
 }
 
 @media only screen and (max-width: 700px) {
